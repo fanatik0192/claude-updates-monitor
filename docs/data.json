@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-11-28T01:45:31.281070",
+  "last_check": "2026-11-29T00:11:50.425653",
   "updates": [
     {
       "source": "Claude Code",
@@ -326,7 +326,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -426,7 +426,7 @@
       "summary_en": "Data package for the ART manuscript.",
       "changelog_items": [],
       "url": "https://github.com/anthropics/art-paper-data",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "Nouveau Depot",
