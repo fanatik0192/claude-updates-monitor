@@ -1,6 +1,25 @@
 {
-  "last_check": "2026-12-01T08:48:43.027636",
+  "last_check": "2026-12-02T15:23:37.476838",
   "updates": [
+    {
+      "source": "Claude Code",
+      "title": "v2.1.334",
+      "title_en": "v2.1.334",
+      "summary": "Ce qui a change Ajout de a recherche box to /model when the list has more than 25 models, matching noms and model IDs; appuyer sur ↓ for s and number keys (#1",
+      "summary_en": "What's changed\n\nAdded a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (#99239) (#1",
+      "changelog_items": [
+        {
+          "type": "added",
+          "text": "a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (#99239) (#1"
+        },
+        {
+          "type": "changed",
+          "text": "Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (#99239) (#1"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "is_new": true
+    },
     {
       "source": "Claude Code",
       "title": "v2.1.333",
@@ -26,7 +45,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -106,31 +125,14 @@
       "is_new": false
     },
     {
-      "source": "Claude Code",
-      "title": "v2.1.329",
-      "title_en": "v2.1.329",
-      "summary": "Ce qui a change Ajout de a trust dialog avertissement that says where a folder's hooks are declared Ajout de a avertissement in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed parametres fail to load Ajout de this session's scheduled tasks, /loop wakeups, the goal and this conversation's dupliquers to /tasks; x stops one a",
-      "summary_en": "What's changed\n\nAdded a trust dialog warning that says where a folder's hooks are declared\nAdded a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load\nAdded this session's scheduled tasks, /loop wakeups, the goal and this conversation's forks to /tasks; x stops one a",
-      "changelog_items": [
-        {
-          "type": "added",
-          "text": "a trust dialog warning that says where a folder's hooks are declared"
-        },
-        {
-          "type": "added",
-          "text": "a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load"
-        },
-        {
-          "type": "added",
-          "text": "this session's scheduled tasks, /loop wakeups, the goal and this conversation's forks to /tasks; x stops one a"
-        },
-        {
-          "type": "changed",
-          "text": "Added a trust dialog warning that says where a folder's hooks are declared"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
-      "is_new": false
+      "source": "SDK Python",
+      "title": "v2.16.0",
+      "title_en": "v2.16.0",
+      "summary": "Fonctionnalites api: add prise en charge de Claude Managed Agents on Amazon Bedrock api: add the storage_not_ready erreur code tools: add max_concurrent_calls to the session tool runner and the environment worker With a value above 1, or None for no limit, the calls of dif",
+      "summary_en": "Features\n\n\napi: add support for Claude Managed Agents on Amazon Bedrock\n\n\napi: add the storage_not_ready error code\n\n\ntools: add max_concurrent_calls to the session tool runner and the environment worker\nWith a value above 1, or None for no limit, the calls of dif",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+      "is_new": true
     },
     {
       "source": "SDK Python",
@@ -140,7 +142,7 @@
       "summary_en": "Features\n\napi: add api_key_requester_unconfirmed error code to the Admin API\napi: add error codes for cost report size limits\napi: add the user_profile_cleared error code to workspace updates\n\nBug Fixes\n\n\nclient: tighten argument checks in structured output helpers</",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK Python",
@@ -173,14 +175,24 @@
       "is_new": false
     },
     {
-      "source": "SDK Python",
-      "title": "v2.11.0",
-      "title_en": "v2.11.0",
-      "summary": "Fonctionnalites api: add Claude Code managed parametres to the Admin API api: add the sandbox_egress_restricted erreur to Admin API plugin methods Corrections de bugs client: encode spaces in query strings as %20 The AWS SigV4 signature of a request now matches its query string when a parameter contai",
-      "summary_en": "Features\n\napi: add Claude Code managed settings to the Admin API\napi: add the sandbox_egress_restricted error to Admin API plugin methods\n\nBug Fixes\n\n\nclient: encode spaces in query strings as %20\nThe AWS SigV4 signature of a request now matches its query string when a parameter contai",
+      "source": "SDK TypeScript",
+      "title": "sdk-v1.16.0",
+      "title_en": "sdk-v1.16.0",
+      "summary": "Fonctionnalites api: add prise en charge de Claude Managed Agents on Amazon Bedrock api: add the storage_not_ready erreur code tools: add maxConcurrentCalls to the session tool runner and the environment worker With a value above 1, or null for no limit, the calls of diffe",
+      "summary_en": "Features\n\n\napi: add support for Claude Managed Agents on Amazon Bedrock\n\n\napi: add the storage_not_ready error code\n\n\ntools: add maxConcurrentCalls to the session tool runner and the environment worker\nWith a value above 1, or null for no limit, the calls of diffe",
       "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
-      "is_new": false
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0",
+      "is_new": true
+    },
+    {
+      "source": "SDK TypeScript",
+      "title": "bedrock-sdk-v1.2.0",
+      "title_en": "bedrock-sdk-v1.2.0",
+      "summary": "Fonctionnalites api: add prise en charge de Claude Managed Agents on Amazon Bedrock",
+      "summary_en": "Features\n\napi: add support for Claude Managed Agents on Amazon Bedrock\n",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.0",
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
@@ -190,7 +202,7 @@
       "summary_en": "Bug Fixes\n\n\nvertex: refuse the Admin API with a clear error\norganization is no longer on the type of AnthropicVertex['beta'], and reading it throws an AnthropicError.\n\n",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -200,7 +212,7 @@
       "summary_en": "Features\n\napi: add api_key_requester_unconfirmed error code to the Admin API\napi: add error codes for cost report size limits\napi: add the user_profile_cleared error code to workspace updates\n\nChores\n\napi: remove retired Claude Sonnet 4.5 models\ndocs:</",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -210,52 +222,32 @@
       "summary_en": "Bug Fixes\n\n\nbedrock: refuse the Admin API with a clear error\norganization is no longer on the type of AnthropicBedrock['beta'], and reading it throws an AnthropicError.\n\n",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4",
-      "is_new": true
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "sdk-v1.14.0",
-      "title_en": "sdk-v1.14.0",
-      "summary": "Fonctionnalites api: add Google-managed data controls for Google Cloud projects api: add Google-managed data controls for utilisateur profichiers api: add prise en charge de compliance review cases, notices, and items Maintenance docs: nom both causes of the tool use limit erreur <stron",
-      "summary_en": "Features\n\napi: add Google-managed data controls for Google Cloud projects\napi: add Google-managed data controls for user profiles\napi: add support for compliance review cases, notices, and items\n\nChores\n\ndocs: name both causes of the tool use limit error\n<stron",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.14.0",
-      "is_new": false
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "sdk-v1.13.0",
-      "title_en": "sdk-v1.13.0",
-      "summary": "Fonctionnalites api: add an erreur code to Message Batches creation api: add External Storage to the Admin API beta api: add webhook events for external storage failure and recovery Corrections de bugs api: taper beta batch request params as message create params Maintenance<",
-      "summary_en": "Features\n\napi: add an error code to Message Batches creation\napi: add External Storage to the Admin API beta\napi: add webhook events for external storage failure and recovery\n\nBug Fixes\n\napi: type beta batch request params as message create params\n\nChores<",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.13.0",
       "is_new": false
     },
     {
       "source": "npm @anthropic-ai/sdk",
-      "title": "v1.15.0",
-      "title_en": "v1.15.0",
-      "summary": "Publie le 2026-11-30",
-      "summary_en": "Publie le 2026-11-30",
+      "title": "v1.16.0",
+      "title_en": "v1.16.0",
+      "summary": "Publie le 2026-12-01",
+      "summary_en": "Publie le 2026-12-01",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
       "is_new": true
     },
     {
       "source": "npm @anthropic-ai/claude-code",
-      "title": "v2.1.333",
-      "title_en": "v2.1.333",
-      "summary": "Publie le 2026-11-30",
-      "summary_en": "Publie le 2026-11-30",
+      "title": "v2.1.334",
+      "title_en": "v2.1.334",
+      "summary": "Publie le 2026-12-01",
+      "summary_en": "Publie le 2026-12-01",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
       "is_new": true
     },
     {
       "source": "PyPI anthropic",
-      "title": "v2.15.0",
-      "title_en": "v2.15.0",
+      "title": "v2.16.0",
+      "title_en": "v2.16.0",
       "summary": "The official Python library for the anthropic API",
       "summary_en": "The official Python library for the anthropic API",
       "changelog_items": [],
@@ -475,16 +467,16 @@
   ],
   "versions": {
     "Journal API": "N/A",
-    "Claude Code": "v2.1.333",
-    "Claude Code npm": "v2.1.333",
-    "SDK Python": "v2.15.0",
-    "SDK Python PyPI": "v2.15.0",
-    "SDK TypeScript": "sdk-v1.13.0",
+    "Claude Code": "v2.1.334",
+    "Claude Code npm": "v2.1.334",
+    "SDK Python": "v2.16.0",
+    "SDK Python PyPI": "v2.16.0",
+    "SDK TypeScript": "bedrock-sdk-v1.1.4",
     "Blog Anthropic": "Articles",
     "Recherche": "Publications",
     "Status API": "Incident",
     "GitHub Anthropic": "Repos",
-    "GitHub Claude Code": "v2.1.329",
-    "GitHub SDK Python": "v2.11.0"
+    "GitHub Claude Code": "v2.1.330",
+    "GitHub SDK Python": "v2.12.0"
   }
 }
