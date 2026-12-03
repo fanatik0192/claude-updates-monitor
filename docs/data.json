@@ -1,6 +1,29 @@
 {
-  "last_check": "2026-12-02T15:23:37.476838",
+  "last_check": "2026-12-03T20:02:04.516687",
   "updates": [
+    {
+      "source": "Claude Code",
+      "title": "v2.1.335",
+      "title_en": "v2.1.335",
+      "summary": "Ce qui a change Ajout de claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Ajout de Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus,",
+      "summary_en": "What's changed\n\nAdded claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans\nAdded Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus,",
+      "changelog_items": [
+        {
+          "type": "added",
+          "text": "claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans"
+        },
+        {
+          "type": "added",
+          "text": "Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus,"
+        },
+        {
+          "type": "changed",
+          "text": "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "is_new": true
+    },
     {
       "source": "Claude Code",
       "title": "v2.1.334",
@@ -18,7 +41,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -102,27 +125,14 @@
       "is_new": false
     },
     {
-      "source": "Claude Code",
-      "title": "v2.1.330",
-      "title_en": "v2.1.330",
-      "summary": "Ce qui a change Ajout de sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login, Claude Code applies the organization's parametres and uses its cloud provider or gateway Ajout de easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS an",
-      "summary_en": "What's changed\n\nAdded sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login, Claude Code applies the organization's settings and uses its cloud provider or gateway\nAdded easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS an",
-      "changelog_items": [
-        {
-          "type": "added",
-          "text": "sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login, Claude Code applies the organization's settings and uses its cloud provider or gateway"
-        },
-        {
-          "type": "added",
-          "text": "easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS an"
-        },
-        {
-          "type": "changed",
-          "text": "Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login, Claude Code applies the organization's settings and uses its cloud provider or gateway"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-      "is_new": false
+      "source": "SDK Python",
+      "title": "v2.17.0",
+      "title_en": "v2.17.0",
+      "summary": "Fonctionnalites api: add the beta analytics list of projects in the new projects experience api: add the organization_url_fetch_desactiverd erreur code Corrections de bugs client: do not reessayer a dropped response body when x-should-reessayer is false If the connection drops or times out while a response bod",
+      "summary_en": "Features\n\napi: add the beta analytics list of projects in the new projects experience\napi: add the organization_url_fetch_disabled error code\n\nBug Fixes\n\n\nclient: do not retry a dropped response body when x-should-retry is false\nIf the connection drops or times out while a response bod",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+      "is_new": true
     },
     {
       "source": "SDK Python",
@@ -132,7 +142,7 @@
       "summary_en": "Features\n\n\napi: add support for Claude Managed Agents on Amazon Bedrock\n\n\napi: add the storage_not_ready error code\n\n\ntools: add max_concurrent_calls to the session tool runner and the environment worker\nWith a value above 1, or None for no limit, the calls of dif",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK Python",
@@ -165,14 +175,34 @@
       "is_new": false
     },
     {
-      "source": "SDK Python",
-      "title": "v2.12.0",
-      "title_en": "v2.12.0",
-      "summary": "Fonctionnalites api: add the image_dimensions_too_large erreur code Corrections de bugs bedrock: send the utilisateur profichier ID in the request body Amazon Bedrock reads utilisateur_profichier_id from the request body and ignores the anthropic-utilisateur-profichier-id header, so a profichier ID given to AnthropicBedrock</",
-      "summary_en": "Features\n\napi: add the image_dimensions_too_large error code\n\nBug Fixes\n\n\nbedrock: send the user profile ID in the request body\nAmazon Bedrock reads user_profile_id from the request body and ignores the anthropic-user-profile-id header, so a profile ID given to AnthropicBedrock</",
+      "source": "SDK TypeScript",
+      "title": "vertex-sdk-v1.1.5",
+      "title_en": "vertex-sdk-v1.1.5",
+      "summary": "Maintenance tests: check that an API erreur noms the URL that the Vertex client requested",
+      "summary_en": "Chores\n\ntests: check that an API error names the URL that the Vertex client requested\n",
       "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
-      "is_new": false
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5",
+      "is_new": true
+    },
+    {
+      "source": "SDK TypeScript",
+      "title": "sdk-v1.17.0",
+      "title_en": "sdk-v1.17.0",
+      "summary": "Fonctionnalites api: add the beta analytics list of projects in the new projects experience api: add the organization_url_fetch_desactiverd erreur code client: throw CredentialsErreur when no credentials are found Corrections de bugs client: nom the host, cause and timeout in connect",
+      "summary_en": "Features\n\napi: add the beta analytics list of projects in the new projects experience\napi: add the organization_url_fetch_disabled error code\nclient: throw CredentialsError when no credentials are found\n\nBug Fixes\n\n\nclient: name the host, cause and timeout in connect",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0",
+      "is_new": true
+    },
+    {
+      "source": "SDK TypeScript",
+      "title": "bedrock-sdk-v1.2.1",
+      "title_en": "bedrock-sdk-v1.2.1",
+      "summary": "Maintenance tests: check that an API erreur noms the URL that the Bedrock client requested",
+      "summary_en": "Chores\n\ntests: check that an API error names the URL that the Bedrock client requested\n",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.1",
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
@@ -182,7 +212,7 @@
       "summary_en": "Features\n\n\napi: add support for Claude Managed Agents on Amazon Bedrock\n\n\napi: add the storage_not_ready error code\n\n\ntools: add maxConcurrentCalls to the session tool runner and the environment worker\nWith a value above 1, or null for no limit, the calls of diffe",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -192,62 +222,32 @@
       "summary_en": "Features\n\napi: add support for Claude Managed Agents on Amazon Bedrock\n",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.0",
-      "is_new": true
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "vertex-sdk-v1.1.4",
-      "title_en": "vertex-sdk-v1.1.4",
-      "summary": "Corrections de bugs vertex: refuse the Admin API with a clear erreur organization is no longer on the taper of AnthropicVertex['beta'], and reading it throws an AnthropicErreur.",
-      "summary_en": "Bug Fixes\n\n\nvertex: refuse the Admin API with a clear error\norganization is no longer on the type of AnthropicVertex['beta'], and reading it throws an AnthropicError.\n\n",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4",
-      "is_new": false
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "sdk-v1.15.0",
-      "title_en": "sdk-v1.15.0",
-      "summary": "Fonctionnalites api: add api_key_requester_unconfirmed erreur code to the Admin API api: add erreur codes for cost report size limits api: add the utilisateur_profichier_cleared erreur code to workspace updates Maintenance api: remove retired Claude Sonnet 4.5 models docs:</",
-      "summary_en": "Features\n\napi: add api_key_requester_unconfirmed error code to the Admin API\napi: add error codes for cost report size limits\napi: add the user_profile_cleared error code to workspace updates\n\nChores\n\napi: remove retired Claude Sonnet 4.5 models\ndocs:</",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0",
-      "is_new": false
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "bedrock-sdk-v1.1.4",
-      "title_en": "bedrock-sdk-v1.1.4",
-      "summary": "Corrections de bugs bedrock: refuse the Admin API with a clear erreur organization is no longer on the taper of AnthropicBedrock['beta'], and reading it throws an AnthropicErreur.",
-      "summary_en": "Bug Fixes\n\n\nbedrock: refuse the Admin API with a clear error\norganization is no longer on the type of AnthropicBedrock['beta'], and reading it throws an AnthropicError.\n\n",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4",
       "is_new": false
     },
     {
       "source": "npm @anthropic-ai/sdk",
-      "title": "v1.16.0",
-      "title_en": "v1.16.0",
-      "summary": "Publie le 2026-12-01",
-      "summary_en": "Publie le 2026-12-01",
+      "title": "v1.17.0",
+      "title_en": "v1.17.0",
+      "summary": "Publie le 2026-12-03",
+      "summary_en": "Publie le 2026-12-03",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
       "is_new": true
     },
     {
       "source": "npm @anthropic-ai/claude-code",
-      "title": "v2.1.334",
-      "title_en": "v2.1.334",
-      "summary": "Publie le 2026-12-01",
-      "summary_en": "Publie le 2026-12-01",
+      "title": "v2.1.335",
+      "title_en": "v2.1.335",
+      "summary": "Publie le 2026-12-02",
+      "summary_en": "Publie le 2026-12-02",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
       "is_new": true
     },
     {
       "source": "PyPI anthropic",
-      "title": "v2.16.0",
-      "title_en": "v2.16.0",
+      "title": "v2.17.0",
+      "title_en": "v2.17.0",
       "summary": "The official Python library for the anthropic API",
       "summary_en": "The official Python library for the anthropic API",
       "changelog_items": [],
@@ -273,6 +273,16 @@
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/s1-sec",
       "is_new": false
+    },
+    {
+      "source": "Blog",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "title_en": "Joint statement on transition to post-quantum cryptography",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "is_new": true
     },
     {
       "source": "Blog",
@@ -342,16 +352,6 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-      "is_new": false
-    },
-    {
-      "source": "Blog",
-      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-      "title_en": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-      "summary": "",
-      "summary_en": "",
-      "changelog_items": [],
-      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
       "is_new": false
     },
     {
@@ -426,6 +426,16 @@
     },
     {
       "source": "Nouveau Depot",
+      "title": "terraform-provider-anthropic",
+      "title_en": "terraform-provider-anthropic",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/terraform-provider-anthropic",
+      "is_new": true
+    },
+    {
+      "source": "Nouveau Depot",
       "title": "FlashProve",
       "title_en": "FlashProve",
       "summary": "A rerecherche prototaper for zero-knowledge proofs of AI inference. Not maintained.",
@@ -453,30 +463,20 @@
       "changelog_items": [],
       "url": "https://github.com/anthropics/oss-scanner",
       "is_new": false
-    },
-    {
-      "source": "Nouveau Depot",
-      "title": "snix",
-      "title_en": "snix",
-      "summary": "Mirror of Snix (git.snix.dev/snix/snix)",
-      "summary_en": "Mirror of Snix (git.snix.dev/snix/snix)",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/snix",
-      "is_new": false
     }
   ],
   "versions": {
     "Journal API": "N/A",
-    "Claude Code": "v2.1.334",
-    "Claude Code npm": "v2.1.334",
-    "SDK Python": "v2.16.0",
-    "SDK Python PyPI": "v2.16.0",
-    "SDK TypeScript": "bedrock-sdk-v1.1.4",
+    "Claude Code": "v2.1.335",
+    "Claude Code npm": "v2.1.335",
+    "SDK Python": "v2.17.0",
+    "SDK Python PyPI": "v2.17.0",
+    "SDK TypeScript": "bedrock-sdk-v1.2.0",
     "Blog Anthropic": "Articles",
     "Recherche": "Publications",
     "Status API": "Incident",
     "GitHub Anthropic": "Repos",
-    "GitHub Claude Code": "v2.1.330",
-    "GitHub SDK Python": "v2.12.0"
+    "GitHub Claude Code": "v2.1.331",
+    "GitHub SDK Python": "v2.13.0"
   }
 }
