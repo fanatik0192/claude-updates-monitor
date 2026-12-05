@@ -1,6 +1,52 @@
 {
-  "last_check": "2026-12-03T20:02:04.516687",
+  "last_check": "2026-12-05T01:29:47.551202",
   "updates": [
+    {
+      "source": "Claude Code",
+      "title": "v2.1.337",
+      "title_en": "v2.1.337",
+      "summary": "Ce qui a change Ajout de overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and cliquable fichier paths in a mod's Markdown Ajout de /plugin install &lt;git address&gt; in the terminal: taper or paste a git@, https:// or owner/repo address to inst",
+      "summary_en": "What's changed\n\nAdded overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown\nAdded /plugin install &lt;git address&gt; in the terminal: type or paste a git@, https:// or owner/repo address to inst",
+      "changelog_items": [
+        {
+          "type": "added",
+          "text": "overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown"
+        },
+        {
+          "type": "added",
+          "text": "/plugin install &lt;git address&gt; in the terminal: type or paste a git@, https:// or owner/repo address to inst"
+        },
+        {
+          "type": "changed",
+          "text": "Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "is_new": true
+    },
+    {
+      "source": "Claude Code",
+      "title": "v2.1.336",
+      "title_en": "v2.1.336",
+      "summary": "Ce qui a change Ajout de hooks and a status line to the parametres that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Ajout de prise en charge de a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise A",
+      "summary_en": "What's changed\n\nAdded hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console\nAdded support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise A",
+      "changelog_items": [
+        {
+          "type": "added",
+          "text": "hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console"
+        },
+        {
+          "type": "added",
+          "text": "support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise A"
+        },
+        {
+          "type": "changed",
+          "text": "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "is_new": true
+    },
     {
       "source": "Claude Code",
       "title": "v2.1.335",
@@ -22,7 +68,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -71,60 +117,6 @@
       "is_new": false
     },
     {
-      "source": "Claude Code",
-      "title": "v2.1.332",
-      "title_en": "v2.1.332",
-      "summary": "Ce qui a change Ajout de skills from MCP servers (beta). They afficher as server:skill in the / menu; other skills keep their noms Ajout de a PreSkillShellCommande hook event that can refuse a skill or commande's inline shell commandes as it loads; on 2.1.331 and older, a parametres fichier naming it ouvrirs a dialog at start Ajout de \"Always del",
-      "summary_en": "What's changed\n\nAdded skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names\nAdded a PreSkillShellCommand hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start\nAdded \"Always del",
-      "changelog_items": [
-        {
-          "type": "added",
-          "text": "skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names"
-        },
-        {
-          "type": "added",
-          "text": "a PreSkillShellCommand hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start"
-        },
-        {
-          "type": "added",
-          "text": "\"Always del"
-        },
-        {
-          "type": "changed",
-          "text": "Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-      "is_new": false
-    },
-    {
-      "source": "Claude Code",
-      "title": "v2.1.331",
-      "title_en": "v2.1.331",
-      "summary": "Ce qui a change Ajout de Code Mode prise en charge in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Ajout de oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535) Ajout de an API connectivity section to",
-      "summary_en": "What's changed\n\nAdded Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS\nAdded oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535)\nAdded an API connectivity section to",
-      "changelog_items": [
-        {
-          "type": "added",
-          "text": "Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS"
-        },
-        {
-          "type": "added",
-          "text": "oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535)"
-        },
-        {
-          "type": "added",
-          "text": "an API connectivity section to"
-        },
-        {
-          "type": "changed",
-          "text": "Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-      "is_new": false
-    },
-    {
       "source": "SDK Python",
       "title": "v2.17.0",
       "title_en": "v2.17.0",
@@ -132,7 +124,7 @@
       "summary_en": "Features\n\napi: add the beta analytics list of projects in the new projects experience\napi: add the organization_url_fetch_disabled error code\n\nBug Fixes\n\n\nclient: do not retry a dropped response body when x-should-retry is false\nIf the connection drops or times out while a response bod",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK Python",
@@ -172,7 +164,7 @@
       "summary_en": "Features\n\napi: add an error code to Message Batches creation\napi: add External Storage to the Admin API beta\napi: add webhook events for external storage failure and recovery\n\nBug Fixes\n\nclient: build the right class for tool results with unknown values\n\nC",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
@@ -182,7 +174,7 @@
       "summary_en": "Chores\n\ntests: check that an API error names the URL that the Vertex client requested\n",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -192,7 +184,7 @@
       "summary_en": "Features\n\napi: add the beta analytics list of projects in the new projects experience\napi: add the organization_url_fetch_disabled error code\nclient: throw CredentialsError when no credentials are found\n\nBug Fixes\n\n\nclient: name the host, cause and timeout in connect",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -202,7 +194,7 @@
       "summary_en": "Chores\n\ntests: check that an API error names the URL that the Bedrock client requested\n",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.1",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -232,14 +224,14 @@
       "summary_en": "Publie le 2026-12-03",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "npm @anthropic-ai/claude-code",
-      "title": "v2.1.335",
-      "title_en": "v2.1.335",
-      "summary": "Publie le 2026-12-02",
-      "summary_en": "Publie le 2026-12-02",
+      "title": "v2.1.337",
+      "title_en": "v2.1.337",
+      "summary": "Publie le 2026-12-04",
+      "summary_en": "Publie le 2026-12-04",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
       "is_new": true
@@ -252,7 +244,7 @@
       "summary_en": "The official Python library for the anthropic API",
       "changelog_items": [],
       "url": "https://pypi.org/project/anthropic/",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -282,7 +274,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -432,7 +424,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://github.com/anthropics/terraform-provider-anthropic",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Nouveau Depot",
@@ -467,8 +459,8 @@
   ],
   "versions": {
     "Journal API": "N/A",
-    "Claude Code": "v2.1.335",
-    "Claude Code npm": "v2.1.335",
+    "Claude Code": "v2.1.337",
+    "Claude Code npm": "v2.1.337",
     "SDK Python": "v2.17.0",
     "SDK Python PyPI": "v2.17.0",
     "SDK TypeScript": "bedrock-sdk-v1.2.0",
@@ -476,7 +468,7 @@
     "Recherche": "Publications",
     "Status API": "Incident",
     "GitHub Anthropic": "Repos",
-    "GitHub Claude Code": "v2.1.331",
+    "GitHub Claude Code": "v2.1.333",
     "GitHub SDK Python": "v2.13.0"
   }
 }
