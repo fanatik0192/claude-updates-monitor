@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-05T01:29:47.551202",
+  "last_check": "2026-12-06T00:43:50.815384",
   "updates": [
     {
       "source": "Claude Code",
@@ -22,7 +22,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -45,7 +45,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -164,7 +164,7 @@
       "summary_en": "Features\n\napi: add an error code to Message Batches creation\napi: add External Storage to the Admin API beta\napi: add webhook events for external storage failure and recovery\n\nBug Fixes\n\nclient: build the right class for tool results with unknown values\n\nC",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -234,7 +234,7 @@
       "summary_en": "Publie le 2026-12-04",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "PyPI anthropic",
@@ -265,6 +265,16 @@
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/s1-sec",
       "is_new": false
+    },
+    {
+      "source": "Blog",
+      "title": "Joint statement from Anthropic and OuvrirAI on recent advances in cryptography",
+      "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "is_new": true
     },
     {
       "source": "Blog",
@@ -334,16 +344,6 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "is_new": false
-    },
-    {
-      "source": "Blog",
-      "title": "Ouvrir call for guest investigators in the life sciences",
-      "title_en": "Open call for guest investigators in the life sciences",
-      "summary": "",
-      "summary_en": "",
-      "changelog_items": [],
-      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
       "is_new": false
     },
     {
