@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-06T00:43:50.815384",
+  "last_check": "2026-12-07T00:53:24.524790",
   "updates": [
     {
       "source": "Claude Code",
@@ -248,33 +248,13 @@
     },
     {
       "source": "Blog",
-      "title": "Investing in the public benefitWe’re committing a portion of Anthropic’s shares to the Anthropic Pub",
-      "title_en": "Investing in the public benefitWe’re committing a portion of Anthropic’s shares to the Anthropic Pub",
-      "summary": "",
-      "summary_en": "",
-      "changelog_items": [],
-      "url": "https://www.anthropic.com/news/public-benefit-fund",
-      "is_new": false
-    },
-    {
-      "source": "Blog",
-      "title": "Anthropic fichiers S-1 with the SEC for proposed initial public offeringToday, Anthropic, PBC fichierd a r",
-      "title_en": "Anthropic files S-1 with the SEC for proposed initial public offeringToday, Anthropic, PBC filed a r",
-      "summary": "",
-      "summary_en": "",
-      "changelog_items": [],
-      "url": "https://www.anthropic.com/news/s1-sec",
-      "is_new": false
-    },
-    {
-      "source": "Blog",
-      "title": "Joint statement from Anthropic and OuvrirAI on recent advances in cryptography",
-      "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "title": "Joint statement from Anthropic and OuvrirAI on recent advances in cryptographyWe're publishing a joint",
+      "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint",
       "summary": "",
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -338,12 +318,32 @@
     },
     {
       "source": "Blog",
+      "title": "Anthropic fichiers S-1 with the SEC for proposed initial public offering",
+      "title_en": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "is_new": false
+    },
+    {
+      "source": "Blog",
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "title_en": "Donating Agent Skills to the Agentic AI Foundation",
       "summary": "",
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "is_new": false
+    },
+    {
+      "source": "Blog",
+      "title": "Ouvrir call for guest investigators in the life sciences",
+      "title_en": "Open call for guest investigators in the life sciences",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
       "is_new": false
     },
     {
