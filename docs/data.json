@@ -1,6 +1,33 @@
 {
-  "last_check": "2026-12-07T00:53:24.524790",
+  "last_check": "2026-12-08T06:19:20.148334",
   "updates": [
+    {
+      "source": "Claude Code",
+      "title": "v2.1.339",
+      "title_en": "v2.1.339",
+      "summary": "Ce qui a change Ajout de Haiku 5.5 to /model on Bedrock, Vertex and Foundry Ajout de a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Ajout de a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and",
+      "summary_en": "What's changed\n\nAdded Haiku 5.5 to /model on Bedrock, Vertex and Foundry\nAdded a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\nAdded a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and ",
+      "changelog_items": [
+        {
+          "type": "added",
+          "text": "Haiku 5.5 to /model on Bedrock, Vertex and Foundry"
+        },
+        {
+          "type": "added",
+          "text": "a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy"
+        },
+        {
+          "type": "added",
+          "text": "a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and"
+        },
+        {
+          "type": "changed",
+          "text": "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "is_new": true
+    },
     {
       "source": "Claude Code",
       "title": "v2.1.337",
@@ -90,31 +117,14 @@
       "is_new": false
     },
     {
-      "source": "Claude Code",
-      "title": "v2.1.333",
-      "title_en": "v2.1.333",
-      "summary": "Ce qui a change Ajout de REVIEW.md prise en charge to /code-review: local reviews now follow the root REVIEW.md on your repository's par defaut branch Ajout de the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Ajout de erreur.details.erreur_code: spend_limit_reached to the 429 for a utilisateur's reached spend limit</l",
-      "summary_en": "What's changed\n\nAdded REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch\nAdded the ability for Claude to stop one running agent of a workflow while the others continue\nGateway: Added error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit</l",
-      "changelog_items": [
-        {
-          "type": "added",
-          "text": "REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch"
-        },
-        {
-          "type": "added",
-          "text": "the ability for Claude to stop one running agent of a workflow while the others continue"
-        },
-        {
-          "type": "added",
-          "text": "error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit</l"
-        },
-        {
-          "type": "changed",
-          "text": "Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-      "is_new": false
+      "source": "SDK Python",
+      "title": "v2.18.0",
+      "title_en": "v2.18.0",
+      "summary": "Fonctionnalites api: add plugin_id to organization skills analytics api: add policy attestations and eligibility lists to beta utilisateur profichiers The beta utilisateur profichiers resource no longer sends a beta value by par defaut and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment UR",
+      "summary_en": "Features\n\n\napi: add plugin_id to organization skills analytics\n\n\napi: add policy attestations and eligibility lists to beta user profiles\nThe beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment UR",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "is_new": true
     },
     {
       "source": "SDK Python",
@@ -157,14 +167,24 @@
       "is_new": false
     },
     {
-      "source": "SDK Python",
-      "title": "v2.13.0",
-      "title_en": "v2.13.0",
-      "summary": "Fonctionnalites api: add an erreur code to Message Batches creation api: add External Storage to the Admin API beta api: add webhook events for external storage failure and recovery Corrections de bugs client: build the right class for tool results with unknown values C",
-      "summary_en": "Features\n\napi: add an error code to Message Batches creation\napi: add External Storage to the Admin API beta\napi: add webhook events for external storage failure and recovery\n\nBug Fixes\n\nclient: build the right class for tool results with unknown values\n\nC",
+      "source": "SDK TypeScript",
+      "title": "sdk-v1.18.0",
+      "title_en": "sdk-v1.18.0",
+      "summary": "Fonctionnalites api: add plugin_id to organization skills analytics api: add policy attestations and eligibility lists to beta utilisateur profichiers The beta utilisateur profichiers resource no longer sends a beta value by par defaut and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment UR",
+      "summary_en": "Features\n\n\napi: add plugin_id to organization skills analytics\n\n\napi: add policy attestations and eligibility lists to beta user profiles\nThe beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment UR",
       "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
-      "is_new": false
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
+      "is_new": true
+    },
+    {
+      "source": "SDK TypeScript",
+      "title": "google-cloud-sdk-v1.1.5",
+      "title_en": "google-cloud-sdk-v1.1.5",
+      "summary": "Corrections de bugs client: raise APIConnectionErreur when a Google jeton request loses its connection A request to Google for an access jeton used to raise google-auth-library's GaxiosErreur when its connection dropped. It now raises APIConnectionErreur, with that erreur as its cause. A jeton request that Google re",
+      "summary_en": "Bug Fixes\n\n\nclient: raise APIConnectionError when a Google token request loses its connection\nA request to Google for an access token used to raise google-auth-library's GaxiosError when its connection dropped.\nIt now raises APIConnectionError, with that error as its cause.\nA token request that Google re",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5",
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
@@ -197,34 +217,14 @@
       "is_new": false
     },
     {
-      "source": "SDK TypeScript",
-      "title": "sdk-v1.16.0",
-      "title_en": "sdk-v1.16.0",
-      "summary": "Fonctionnalites api: add prise en charge de Claude Managed Agents on Amazon Bedrock api: add the storage_not_ready erreur code tools: add maxConcurrentCalls to the session tool runner and the environment worker With a value above 1, or null for no limit, the calls of diffe",
-      "summary_en": "Features\n\n\napi: add support for Claude Managed Agents on Amazon Bedrock\n\n\napi: add the storage_not_ready error code\n\n\ntools: add maxConcurrentCalls to the session tool runner and the environment worker\nWith a value above 1, or null for no limit, the calls of diffe",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0",
-      "is_new": false
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "bedrock-sdk-v1.2.0",
-      "title_en": "bedrock-sdk-v1.2.0",
-      "summary": "Fonctionnalites api: add prise en charge de Claude Managed Agents on Amazon Bedrock",
-      "summary_en": "Features\n\napi: add support for Claude Managed Agents on Amazon Bedrock\n",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.0",
-      "is_new": false
-    },
-    {
       "source": "npm @anthropic-ai/sdk",
-      "title": "v1.17.0",
-      "title_en": "v1.17.0",
-      "summary": "Publie le 2026-12-03",
-      "summary_en": "Publie le 2026-12-03",
+      "title": "v1.18.0",
+      "title_en": "v1.18.0",
+      "summary": "Publie le 2026-12-07",
+      "summary_en": "Publie le 2026-12-07",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "npm @anthropic-ai/claude-code",
@@ -238,13 +238,13 @@
     },
     {
       "source": "PyPI anthropic",
-      "title": "v2.17.0",
-      "title_en": "v2.17.0",
+      "title": "v2.18.0",
+      "title_en": "v2.18.0",
       "summary": "The official Python library for the anthropic API",
       "summary_en": "The official Python library for the anthropic API",
       "changelog_items": [],
       "url": "https://pypi.org/project/anthropic/",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "Blog",
@@ -461,14 +461,14 @@
     "Journal API": "N/A",
     "Claude Code": "v2.1.337",
     "Claude Code npm": "v2.1.337",
-    "SDK Python": "v2.17.0",
-    "SDK Python PyPI": "v2.17.0",
-    "SDK TypeScript": "bedrock-sdk-v1.2.0",
+    "SDK Python": "v2.18.0",
+    "SDK Python PyPI": "v2.18.0",
+    "SDK TypeScript": "bedrock-sdk-v1.2.1",
     "Blog Anthropic": "Articles",
     "Recherche": "Publications",
     "Status API": "Incident",
     "GitHub Anthropic": "Repos",
-    "GitHub Claude Code": "v2.1.333",
-    "GitHub SDK Python": "v2.13.0"
+    "GitHub Claude Code": "v2.1.334",
+    "GitHub SDK Python": "v2.14.0"
   }
 }
