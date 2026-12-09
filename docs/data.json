@@ -1,6 +1,33 @@
 {
-  "last_check": "2026-12-08T06:19:20.148334",
+  "last_check": "2026-12-09T03:59:22.178220",
   "updates": [
+    {
+      "source": "Claude Code",
+      "title": "v2.1.340",
+      "title_en": "v2.1.340",
+      "summary": "Ce qui a change Ajout de lockedEffortLevel to managed parametres, so admins can lock the effort level for their organization Ajout de Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Ajout de avertissements when a plugin that your organi",
+      "summary_en": "What's changed\n\nAdded lockedEffortLevel to managed settings, so admins can lock the effort level for their organization\nAdded Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\nAdded warnings when a plugin that your organi",
+      "changelog_items": [
+        {
+          "type": "added",
+          "text": "lockedEffortLevel to managed settings, so admins can lock the effort level for their organization"
+        },
+        {
+          "type": "added",
+          "text": "Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials"
+        },
+        {
+          "type": "added",
+          "text": "warnings when a plugin that your organi"
+        },
+        {
+          "type": "changed",
+          "text": "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "is_new": true
+    },
     {
       "source": "Claude Code",
       "title": "v2.1.339",
@@ -26,7 +53,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -98,25 +125,6 @@
       "is_new": false
     },
     {
-      "source": "Claude Code",
-      "title": "v2.1.334",
-      "title_en": "v2.1.334",
-      "summary": "Ce qui a change Ajout de a recherche box to /model when the list has more than 25 models, matching noms and model IDs; appuyer sur ↓ for s and number keys (#1",
-      "summary_en": "What's changed\n\nAdded a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (#99239) (#1",
-      "changelog_items": [
-        {
-          "type": "added",
-          "text": "a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (#99239) (#1"
-        },
-        {
-          "type": "changed",
-          "text": "Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (#99239) (#1"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-      "is_new": false
-    },
-    {
       "source": "SDK Python",
       "title": "v2.18.0",
       "title_en": "v2.18.0",
@@ -124,7 +132,7 @@
       "summary_en": "Features\n\n\napi: add plugin_id to organization skills analytics\n\n\napi: add policy attestations and eligibility lists to beta user profiles\nThe beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment UR",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK Python",
@@ -174,7 +182,7 @@
       "summary_en": "Features\n\n\napi: add plugin_id to organization skills analytics\n\n\napi: add policy attestations and eligibility lists to beta user profiles\nThe beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment UR",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -184,7 +192,7 @@
       "summary_en": "Bug Fixes\n\n\nclient: raise APIConnectionError when a Google token request loses its connection\nA request to Google for an access token used to raise google-auth-library's GaxiosError when its connection dropped.\nIt now raises APIConnectionError, with that error as its cause.\nA token request that Google re",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -194,7 +202,7 @@
       "summary_en": "Chores\n\ntests: check that an API error names the URL that the Vertex client requested\n",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
@@ -224,7 +232,7 @@
       "summary_en": "Publie le 2026-12-07",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "npm @anthropic-ai/claude-code",
@@ -244,7 +252,7 @@
       "summary_en": "The official Python library for the anthropic API",
       "changelog_items": [],
       "url": "https://pypi.org/project/anthropic/",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -284,7 +292,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "Blog",
@@ -414,7 +422,7 @@
       "summary_en": "Data package for the ART manuscript.",
       "changelog_items": [],
       "url": "https://github.com/anthropics/art-paper-data",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "Nouveau Depot",
@@ -468,7 +476,7 @@
     "Recherche": "Publications",
     "Status API": "Incident",
     "GitHub Anthropic": "Repos",
-    "GitHub Claude Code": "v2.1.334",
+    "GitHub Claude Code": "v2.1.335",
     "GitHub SDK Python": "v2.14.0"
   }
 }
