@@ -1,6 +1,33 @@
 {
-  "last_check": "2026-12-11T09:32:59.808333",
+  "last_check": "2026-12-12T09:59:24.296167",
   "updates": [
+    {
+      "source": "Claude Code",
+      "title": "v2.1.346",
+      "title_en": "v2.1.346",
+      "summary": "Ce qui a change Ajout de sandbox.allowNewRepositories for macOS: with it on, sandboxed commandes can clone or create git repositories inside your project Ajout de a avertissement to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Ajout de OTEL_LOG_SYSTEM_PROM",
+      "summary_en": "What's changed\n\nAdded sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\nAdded a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next\nAdded OTEL_LOG_SYSTEM_PROM",
+      "changelog_items": [
+        {
+          "type": "added",
+          "text": "sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project"
+        },
+        {
+          "type": "added",
+          "text": "a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next"
+        },
+        {
+          "type": "added",
+          "text": "OTEL_LOG_SYSTEM_PROM"
+        },
+        {
+          "type": "changed",
+          "text": "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "is_new": true
+    },
     {
       "source": "Claude Code",
       "title": "v2.1.345",
@@ -26,7 +53,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -107,30 +134,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "is_new": false
-    },
-    {
-      "source": "Claude Code",
-      "title": "v2.1.337",
-      "title_en": "v2.1.337",
-      "summary": "Ce qui a change Ajout de overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and cliquable fichier paths in a mod's Markdown Ajout de /plugin install &lt;git address&gt; in the terminal: taper or paste a git@, https:// or owner/repo address to inst",
-      "summary_en": "What's changed\n\nAdded overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown\nAdded /plugin install &lt;git address&gt; in the terminal: type or paste a git@, https:// or owner/repo address to inst",
-      "changelog_items": [
-        {
-          "type": "added",
-          "text": "overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown"
-        },
-        {
-          "type": "added",
-          "text": "/plugin install &lt;git address&gt; in the terminal: type or paste a git@, https:// or owner/repo address to inst"
-        },
-        {
-          "type": "changed",
-          "text": "Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "SDK Python",
@@ -140,7 +144,7 @@
       "summary_en": "Features\n\napi: add claude.ai Project filtering and grouping to the usage and cost reports\napi: add delivery_health.traces to beta telemetry destinations\napi: add Project tag filtering and grouping to the usage and cost reports\napi: add support for Project tags in the Admin API\n",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK Python",
@@ -190,7 +194,7 @@
       "summary_en": "Features\n\napi: add claude.ai Project filtering and grouping to the usage and cost reports\napi: add delivery_health.traces to beta telemetry destinations\napi: add Project tag filtering and grouping to the usage and cost reports\napi: add support for Project tags in the Admin API\n",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -240,14 +244,14 @@
       "summary_en": "Publie le 2026-12-10",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "npm @anthropic-ai/claude-code",
-      "title": "v2.1.341",
-      "title_en": "v2.1.341",
-      "summary": "Publie le 2026-12-09",
-      "summary_en": "Publie le 2026-12-09",
+      "title": "v2.1.346",
+      "title_en": "v2.1.346",
+      "summary": "Publie le 2026-12-11",
+      "summary_en": "Publie le 2026-12-11",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
       "is_new": true
@@ -260,7 +264,7 @@
       "summary_en": "The official Python library for the anthropic API",
       "changelog_items": [],
       "url": "https://pypi.org/project/anthropic/",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -280,7 +284,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/risk-report-updates",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -421,12 +425,62 @@
       "changelog_items": [],
       "url": "https://status.claude.com",
       "is_new": true
+    },
+    {
+      "source": "Nouveau Depot",
+      "title": "multi-agent-political-economy",
+      "title_en": "multi-agent-political-economy",
+      "summary": "Prompts and harness for five simulated multi-agent experiments.",
+      "summary_en": "Prompts and harness for five simulated multi-agent experiments.",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/multi-agent-political-economy",
+      "is_new": false
+    },
+    {
+      "source": "Nouveau Depot",
+      "title": "art-paper-data",
+      "title_en": "art-paper-data",
+      "summary": "Data package for the ART manuscript.",
+      "summary_en": "Data package for the ART manuscript.",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/art-paper-data",
+      "is_new": false
+    },
+    {
+      "source": "Nouveau Depot",
+      "title": "terraform-provider-anthropic",
+      "title_en": "terraform-provider-anthropic",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/terraform-provider-anthropic",
+      "is_new": false
+    },
+    {
+      "source": "Nouveau Depot",
+      "title": "FlashProve",
+      "title_en": "FlashProve",
+      "summary": "A rerecherche prototaper for zero-knowledge proofs of AI inference. Not maintained.",
+      "summary_en": "A research prototype for zero-knowledge proofs of AI inference. Not maintained.",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/FlashProve",
+      "is_new": false
+    },
+    {
+      "source": "Nouveau Depot",
+      "title": "single-agent-loop-kit",
+      "title_en": "single-agent-loop-kit",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/single-agent-loop-kit",
+      "is_new": false
     }
   ],
   "versions": {
     "Journal API": "N/A",
-    "Claude Code": "v2.1.341",
-    "Claude Code npm": "v2.1.341",
+    "Claude Code": "v2.1.346",
+    "Claude Code npm": "v2.1.346",
     "SDK Python": "v2.20.0",
     "SDK Python PyPI": "v2.20.0",
     "SDK TypeScript": "foundry-sdk-v1.2.0",
@@ -434,7 +488,7 @@
     "Recherche": "Publications",
     "Status API": "Incident",
     "GitHub Anthropic": "Repos",
-    "GitHub Claude Code": "v2.1.337",
+    "GitHub Claude Code": "v2.1.339",
     "GitHub SDK Python": "v2.16.0"
   }
 }
