@@ -1,6 +1,29 @@
 {
-  "last_check": "2026-12-14T08:26:43.801713",
+  "last_check": "2026-12-15T14:31:51.945920",
   "updates": [
+    {
+      "source": "Claude Code",
+      "title": "v2.1.347",
+      "title_en": "v2.1.347",
+      "summary": "Ce qui a change Ajout de /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Ajout de a prompt to allow an action that auto mode blocked, affichern when Claude stops without it. For a commande in the terminal, appuyer sur ctrl+x y to always allow it or ctrl+x",
+      "summary_en": "What's changed\n\nAdded /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps\nAdded a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x",
+      "changelog_items": [
+        {
+          "type": "added",
+          "text": "/eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps"
+        },
+        {
+          "type": "added",
+          "text": "a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x"
+        },
+        {
+          "type": "changed",
+          "text": "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "is_new": true
+    },
     {
       "source": "Claude Code",
       "title": "v2.1.346",
@@ -110,31 +133,14 @@
       "is_new": false
     },
     {
-      "source": "Claude Code",
-      "title": "v2.1.339",
-      "title_en": "v2.1.339",
-      "summary": "Ce qui a change Ajout de Haiku 5.5 to /model on Bedrock, Vertex and Foundry Ajout de a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Ajout de a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and",
-      "summary_en": "What's changed\n\nAdded Haiku 5.5 to /model on Bedrock, Vertex and Foundry\nAdded a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\nAdded a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and ",
-      "changelog_items": [
-        {
-          "type": "added",
-          "text": "Haiku 5.5 to /model on Bedrock, Vertex and Foundry"
-        },
-        {
-          "type": "added",
-          "text": "a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy"
-        },
-        {
-          "type": "added",
-          "text": "a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and"
-        },
-        {
-          "type": "changed",
-          "text": "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "is_new": false
+      "source": "SDK Python",
+      "title": "v2.21.0",
+      "title_en": "v2.21.0",
+      "summary": "Fonctionnalites api: add skill_id, message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add chat and session tags to the usage and cost reports a",
+      "summary_en": "Features\n\n\napi: add skill_id, message_batch_id and similar fields to delete responses and deprecate their id\n\n\napi: add allow_on_chats_and_sessions to Project tag keys\n\n\napi: add chat and session tags to the usage and cost reports\n\n\na",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
+      "is_new": true
     },
     {
       "source": "SDK Python",
@@ -177,94 +183,84 @@
       "is_new": false
     },
     {
-      "source": "SDK Python",
-      "title": "v2.16.0",
-      "title_en": "v2.16.0",
-      "summary": "Fonctionnalites api: add prise en charge de Claude Managed Agents on Amazon Bedrock api: add the storage_not_ready erreur code tools: add max_concurrent_calls to the session tool runner and the environment worker With a value above 1, or None for no limit, the calls of dif",
-      "summary_en": "Features\n\n\napi: add support for Claude Managed Agents on Amazon Bedrock\n\n\napi: add the storage_not_ready error code\n\n\ntools: add max_concurrent_calls to the session tool runner and the environment worker\nWith a value above 1, or None for no limit, the calls of dif",
+      "source": "SDK TypeScript",
+      "title": "vertex-sdk-v1.2.1",
+      "title_en": "vertex-sdk-v1.2.1",
+      "summary": "Corrections de bugs vertex: avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an APIConnectionErreur. Maintenance internal: tidy tests and tool configs",
+      "summary_en": "Bug Fixes\n\n\nvertex: avoid an unhandled rejection when Google credentials fail to load\nThe failure still reaches the first request as an APIConnectionError.\n\n\nChores\n\ninternal: tidy tests and tool configs\n",
       "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
-      "is_new": false
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1",
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
-      "title": "sdk-v1.20.0",
-      "title_en": "sdk-v1.20.0",
-      "summary": "Fonctionnalites api: add claude.ai Project filtrage and grouping to the usage and cost reports api: add delivery_health.traces to beta telemetry destinations api: add Project tag filtrage and grouping to the usage and cost reports api: add prise en charge de Project tags in the Admin API",
-      "summary_en": "Features\n\napi: add claude.ai Project filtering and grouping to the usage and cost reports\napi: add delivery_health.traces to beta telemetry destinations\napi: add Project tag filtering and grouping to the usage and cost reports\napi: add support for Project tags in the Admin API\n",
+      "title": "sdk-v1.21.0",
+      "title_en": "sdk-v1.21.0",
+      "summary": "Fonctionnalites api: add skill_id, message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add chat and session tags to the usage and cost reports a",
+      "summary_en": "Features\n\n\napi: add skill_id, message_batch_id and similar fields to delete responses and deprecate their id\n\n\napi: add allow_on_chats_and_sessions to Project tag keys\n\n\napi: add chat and session tags to the usage and cost reports\n\n\na",
       "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0",
-      "is_new": false
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0",
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
-      "title": "vertex-sdk-v1.2.0",
-      "title_en": "vertex-sdk-v1.2.0",
-      "summary": "Fonctionnalites prise en charge importing package.json from each package",
-      "summary_en": "Features\n\nsupport importing package.json from each package\n",
+      "title": "google-cloud-sdk-v1.2.1",
+      "title_en": "google-cloud-sdk-v1.2.1",
+      "summary": "Maintenance internal: tidy tests and tool configs",
+      "summary_en": "Chores\n\ninternal: tidy tests and tool configs\n",
       "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.0",
-      "is_new": false
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.1",
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
-      "title": "sdk-v1.19.0",
-      "title_en": "sdk-v1.19.0",
-      "summary": "Fonctionnalites api: add async tools and Managed Agents personnalise tool policies Adds status on tool results, the wait_20261101 tool and capabilities.async_tools. Managed Agents gains async_tools on sessions and deployments, and permission_policy on personnalise tools. api:</stro",
-      "summary_en": "Features\n\n\napi: add async tools and Managed Agents custom tool policies\nAdds status on tool results, the wait_20261101 tool and capabilities.async_tools. Managed Agents gains async_tools on sessions and deployments, and permission_policy on custom tools.\n\n\napi:</stro",
+      "title": "foundry-sdk-v1.2.1",
+      "title_en": "foundry-sdk-v1.2.1",
+      "summary": "Maintenance internal: tidy tests and tool configs Documentation readme: pass a resource nom, not a hostnom, as resource The examples passed a hostnom, which the client would turn into a base URL that doesn't exist. The \"Using Model Deployments\" section is gone, because the client has no deploymen",
+      "summary_en": "Chores\n\ninternal: tidy tests and tool configs\n\nDocumentation\n\n\nreadme: pass a resource name, not a hostname, as resource\nThe examples passed a hostname, which the client would turn into a base URL that doesn't exist. The \"Using Model Deployments\" section is gone, because the client has no deploymen",
       "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0",
-      "is_new": false
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.1",
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
-      "title": "google-cloud-sdk-v1.2.0",
-      "title_en": "google-cloud-sdk-v1.2.0",
-      "summary": "Fonctionnalites prise en charge importing package.json from each package Corrections de bugs google-cloud: send compliance routes to the organization endpoint",
-      "summary_en": "Features\n\nsupport importing package.json from each package\n\nBug Fixes\n\ngoogle-cloud: send compliance routes to the organization endpoint\n",
+      "title": "bedrock-sdk-v1.3.1",
+      "title_en": "bedrock-sdk-v1.3.1",
+      "summary": "Maintenance internal: tidy tests and tool configs",
+      "summary_en": "Chores\n\ninternal: tidy tests and tool configs\n",
       "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.0",
-      "is_new": false
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "foundry-sdk-v1.2.0",
-      "title_en": "foundry-sdk-v1.2.0",
-      "summary": "Fonctionnalites prise en charge importing package.json from each package",
-      "summary_en": "Features\n\nsupport importing package.json from each package\n",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.0",
-      "is_new": false
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.1",
+      "is_new": true
     },
     {
       "source": "npm @anthropic-ai/sdk",
-      "title": "v1.20.0",
-      "title_en": "v1.20.0",
-      "summary": "Publie le 2026-12-10",
-      "summary_en": "Publie le 2026-12-10",
+      "title": "v1.21.0",
+      "title_en": "v1.21.0",
+      "summary": "Publie le 2026-12-14",
+      "summary_en": "Publie le 2026-12-14",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "npm @anthropic-ai/claude-code",
-      "title": "v2.1.346",
-      "title_en": "v2.1.346",
-      "summary": "Publie le 2026-12-11",
-      "summary_en": "Publie le 2026-12-11",
+      "title": "v2.1.347",
+      "title_en": "v2.1.347",
+      "summary": "Publie le 2026-12-14",
+      "summary_en": "Publie le 2026-12-14",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "PyPI anthropic",
-      "title": "v2.20.0",
-      "title_en": "v2.20.0",
+      "title": "v2.21.0",
+      "title_en": "v2.21.0",
       "summary": "The official Python library for the anthropic API",
       "summary_en": "The official Python library for the anthropic API",
       "changelog_items": [],
       "url": "https://pypi.org/project/anthropic/",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "Blog",
@@ -398,23 +394,23 @@
     },
     {
       "source": "Recherche",
-      "title": "Claude solves two ouvrir problems in the physics of black holes",
-      "title_en": "Claude solves two open problems in the physics of black holes",
+      "title": "A new dwarf planet, hidden in public data",
+      "title_en": "A new dwarf planet, hidden in public data",
       "summary": "",
       "summary_en": "",
       "changelog_items": [],
-      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-      "is_new": false
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "is_new": true
     },
     {
       "source": "Recherche",
-      "title": "Investigating vault particles with Claude",
-      "title_en": "Investigating vault particles with Claude",
+      "title": "The political economy of multi-agent governance",
+      "title_en": "The political economy of multi-agent governance",
       "summary": "",
       "summary_en": "",
       "changelog_items": [],
-      "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
-      "is_new": false
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "is_new": true
     },
     {
       "source": "Statut",
@@ -479,16 +475,16 @@
   ],
   "versions": {
     "Journal API": "N/A",
-    "Claude Code": "v2.1.346",
-    "Claude Code npm": "v2.1.346",
-    "SDK Python": "v2.20.0",
-    "SDK Python PyPI": "v2.20.0",
-    "SDK TypeScript": "foundry-sdk-v1.2.0",
+    "Claude Code": "v2.1.347",
+    "Claude Code npm": "v2.1.347",
+    "SDK Python": "v2.21.0",
+    "SDK Python PyPI": "v2.21.0",
+    "SDK TypeScript": "bedrock-sdk-v1.3.1",
     "Blog Anthropic": "Articles",
     "Recherche": "Publications",
     "Status API": "Incident",
     "GitHub Anthropic": "Repos",
-    "GitHub Claude Code": "v2.1.339",
-    "GitHub SDK Python": "v2.16.0"
+    "GitHub Claude Code": "v2.1.340",
+    "GitHub SDK Python": "v2.17.0"
   }
 }
