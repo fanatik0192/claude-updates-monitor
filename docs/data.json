@@ -1,6 +1,29 @@
 {
-  "last_check": "2026-12-17T00:42:31.205169",
+  "last_check": "2026-12-17T22:38:36.520098",
   "updates": [
+    {
+      "source": "Claude Code",
+      "title": "v2.1.352",
+      "title_en": "v2.1.352",
+      "summary": "Ce qui a change Ajout de /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request Ajout de prise en charge in parametres fichiers for deny and ask regles on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*)<",
+      "summary_en": "What's changed\n\nAdded /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request\nAdded support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*)<",
+      "changelog_items": [
+        {
+          "type": "added",
+          "text": "/code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request"
+        },
+        {
+          "type": "added",
+          "text": "support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*)<"
+        },
+        {
+          "type": "changed",
+          "text": "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "is_new": true
+    },
     {
       "source": "Claude Code",
       "title": "v2.1.351",
@@ -14,7 +37,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -29,7 +52,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -52,7 +75,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -78,29 +101,6 @@
       "is_new": false
     },
     {
-      "source": "Claude Code",
-      "title": "v2.1.347",
-      "title_en": "v2.1.347",
-      "summary": "Ce qui a change Ajout de /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Ajout de a prompt to allow an action that auto mode blocked, affichern when Claude stops without it. For a commande in the terminal, appuyer sur ctrl+x y to always allow it or ctrl+x",
-      "summary_en": "What's changed\n\nAdded /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps\nAdded a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x",
-      "changelog_items": [
-        {
-          "type": "added",
-          "text": "/eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps"
-        },
-        {
-          "type": "added",
-          "text": "a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x"
-        },
-        {
-          "type": "changed",
-          "text": "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "is_new": false
-    },
-    {
       "source": "SDK Python",
       "title": "v2.22.0",
       "title_en": "v2.22.0",
@@ -108,7 +108,7 @@
       "summary_en": "Features\n\n\napi: add IAM user and root user caller types for Amazon Bedrock\n\n\napi: add plugin IDs to organization plugin analytics\n\n\napi: add support for telemetry destinations outside beta\n\n\napi: remove deprecated fields from beta telemetry destinations\nThe",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK Python",
@@ -138,7 +138,7 @@
       "summary_en": "Features\n\n\napi: add async tools and Managed Agents custom tool policies\nAdds status on tool results, the wait_20261101 tool and capabilities.async_tools. Managed Agents gains async_tools on sessions and deployments, and permission_policy on custom tools.\n\n\napi:</stro",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "SDK Python",
@@ -158,7 +158,7 @@
       "summary_en": "Chores\n\ninternal: remove unused dev dependencies\n",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -168,7 +168,7 @@
       "summary_en": "Features\n\n\napi: add IAM user and root user caller types for Amazon Bedrock\n\n\napi: add plugin IDs to organization plugin analytics\n\n\napi: add support for telemetry destinations outside beta\n\n\napi: remove deprecated fields from beta telemetry destinations\nThe",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -178,7 +178,7 @@
       "summary_en": "Chores\n\ninternal: generate the clients for other platforms\ninternal: remove unused dev dependencies\n",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -188,7 +188,7 @@
       "summary_en": "Chores\n\ninternal: generate the clients for other platforms\ninternal: remove unused dev dependencies\n",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.2",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -198,7 +198,7 @@
       "summary_en": "Features\n\nbedrock: support token counting on the Bedrock client\n\nBug Fixes\n\n\nbedrock: reuse temporary AWS credentials across requests\nAnthropicBedrock and AnthropicBedrockMantle looked up AWS credentials again for every request, which meant a call to STS, SSO, the container or instance",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "npm @anthropic-ai/sdk",
@@ -208,14 +208,14 @@
       "summary_en": "Publie le 2026-12-16",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "npm @anthropic-ai/claude-code",
-      "title": "v2.1.351",
-      "title_en": "v2.1.351",
-      "summary": "Publie le 2026-12-16",
-      "summary_en": "Publie le 2026-12-16",
+      "title": "v2.1.352",
+      "title_en": "v2.1.352",
+      "summary": "Publie le 2026-12-17",
+      "summary_en": "Publie le 2026-12-17",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
       "is_new": true
@@ -228,16 +228,6 @@
       "summary_en": "The official Python library for the anthropic API",
       "changelog_items": [],
       "url": "https://pypi.org/project/anthropic/",
-      "is_new": true
-    },
-    {
-      "source": "Blog",
-      "title": "Joint statement from Anthropic and OuvrirAI on recent advances in cryptographyWe're publishing a joint",
-      "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint",
-      "summary": "",
-      "summary_en": "",
-      "changelog_items": [],
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "is_new": false
     },
     {
@@ -252,13 +242,23 @@
     },
     {
       "source": "Blog",
+      "title": "Joint statement from Anthropic and OuvrirAI on recent advances in cryptographyWe're publishing a joint",
+      "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "is_new": false
+    },
+    {
+      "source": "Blog",
       "title": "Advancing the Model Hardware Standard with Arm",
       "title_en": "Advancing the Model Hardware Standard with Arm",
       "summary": "",
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -318,7 +318,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/roadshow-launch",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "Blog",
@@ -378,7 +378,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Statut",
@@ -388,6 +388,16 @@
       "summary_en": "Un probleme est actuellement detecte sur les services Claude.",
       "changelog_items": [],
       "url": "https://status.claude.com",
+      "is_new": true
+    },
+    {
+      "source": "Nouveau Depot",
+      "title": "via-align",
+      "title_en": "via-align",
+      "summary": "Fast recherche and alignment of protein structures.",
+      "summary_en": "Fast search and alignment of protein structures.",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/via-align",
       "is_new": true
     },
     {
@@ -408,7 +418,7 @@
       "summary_en": "Anthropic's client library for the Claude API (public beta)",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-rust",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Nouveau Depot",
@@ -429,22 +439,12 @@
       "changelog_items": [],
       "url": "https://github.com/anthropics/terraform-provider-anthropic",
       "is_new": false
-    },
-    {
-      "source": "Nouveau Depot",
-      "title": "FlashProve",
-      "title_en": "FlashProve",
-      "summary": "A rerecherche prototaper for zero-knowledge proofs of AI inference. Not maintained.",
-      "summary_en": "A research prototype for zero-knowledge proofs of AI inference. Not maintained.",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/FlashProve",
-      "is_new": false
     }
   ],
   "versions": {
     "Journal API": "N/A",
-    "Claude Code": "v2.1.351",
-    "Claude Code npm": "v2.1.351",
+    "Claude Code": "v2.1.352",
+    "Claude Code npm": "v2.1.352",
     "SDK Python": "v2.22.0",
     "SDK Python PyPI": "v2.22.0",
     "SDK TypeScript": "bedrock-sdk-v1.4.0",
@@ -452,7 +452,7 @@
     "Recherche": "Publications",
     "Status API": "Incident",
     "GitHub Anthropic": "Repos",
-    "GitHub Claude Code": "v2.1.347",
+    "GitHub Claude Code": "v2.1.348",
     "GitHub SDK Python": "v2.18.0"
   }
 }
