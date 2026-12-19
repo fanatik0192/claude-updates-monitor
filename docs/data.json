@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-18T22:36:43.717295",
+  "last_check": "2026-12-19T21:50:52.555624",
   "updates": [
     {
       "source": "Claude Code",
@@ -26,7 +26,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -112,7 +112,7 @@
       "summary_en": "Features\n\n\napi: add Claude Science to the product filter of the usage and cost reports\n\n\napi: add connector file upload and download counts to user analytics\n\n\napi: add each user's tagged request count to the analytics users report\n\n\napi: add images in MCP tool re",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK Python",
@@ -162,7 +162,7 @@
       "summary_en": "Features\n\n\napi: add Claude Science to the product filter of the usage and cost reports\n\n\napi: add connector file upload and download counts to user analytics\n\n\napi: add each user's tagged request count to the analytics users report\n\n\napi: add images in MCP tool re",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK TypeScript",
@@ -212,7 +212,7 @@
       "summary_en": "Publie le 2026-12-18",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "npm @anthropic-ai/claude-code",
@@ -222,7 +222,7 @@
       "summary_en": "Publie le 2026-12-18",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "PyPI anthropic",
@@ -232,7 +232,7 @@
       "summary_en": "The official Python library for the anthropic API",
       "changelog_items": [],
       "url": "https://pypi.org/project/anthropic/",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -253,6 +253,16 @@
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "is_new": false
+    },
+    {
+      "source": "Blog",
+      "title": "Expanding our safeguards on AI rerecherche",
+      "title_en": "Expanding our safeguards on AI research",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "is_new": true
     },
     {
       "source": "Blog",
@@ -325,16 +335,6 @@
       "is_new": false
     },
     {
-      "source": "Blog",
-      "title": "AI for Science expands to foundations and rerecherche institutions",
-      "title_en": "AI for Science expands to foundations and research institutions",
-      "summary": "",
-      "summary_en": "",
-      "changelog_items": [],
-      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-      "is_new": false
-    },
-    {
       "source": "Recherche",
       "title": "Frontier Red Team",
       "title_en": "Frontier Red Team",
@@ -352,7 +352,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/research/team/interpretability",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "Recherche",
@@ -393,6 +393,56 @@
       "changelog_items": [],
       "url": "https://status.claude.com",
       "is_new": true
+    },
+    {
+      "source": "Nouveau Depot",
+      "title": "rattle",
+      "title_en": "rattle",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/rattle",
+      "is_new": true
+    },
+    {
+      "source": "Nouveau Depot",
+      "title": "via-align",
+      "title_en": "via-align",
+      "summary": "Fast recherche and alignment of protein structures.",
+      "summary_en": "Fast search and alignment of protein structures.",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/via-align",
+      "is_new": false
+    },
+    {
+      "source": "Nouveau Depot",
+      "title": "multi-agent-political-economy",
+      "title_en": "multi-agent-political-economy",
+      "summary": "Prompts and harness for five simulated multi-agent experiments.",
+      "summary_en": "Prompts and harness for five simulated multi-agent experiments.",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/multi-agent-political-economy",
+      "is_new": false
+    },
+    {
+      "source": "Nouveau Depot",
+      "title": "anthropic-sdk-rust",
+      "title_en": "anthropic-sdk-rust",
+      "summary": "Anthropic's client library for the Claude API (public beta)",
+      "summary_en": "Anthropic's client library for the Claude API (public beta)",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-rust",
+      "is_new": false
+    },
+    {
+      "source": "Nouveau Depot",
+      "title": "art-paper-data",
+      "title_en": "art-paper-data",
+      "summary": "Data package for the ART manuscript.",
+      "summary_en": "Data package for the ART manuscript.",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/art-paper-data",
+      "is_new": false
     }
   ],
   "versions": {
