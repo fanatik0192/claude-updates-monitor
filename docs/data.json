@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-19T21:50:52.555624",
+  "last_check": "2026-12-20T22:05:22.311318",
   "updates": [
     {
       "source": "Claude Code",
@@ -262,7 +262,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -352,7 +352,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/research/team/interpretability",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Recherche",
@@ -402,7 +402,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://github.com/anthropics/rattle",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Nouveau Depot",
