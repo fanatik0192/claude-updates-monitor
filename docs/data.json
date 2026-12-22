@@ -1,6 +1,33 @@
 {
-  "last_check": "2026-12-20T22:05:22.311318",
+  "last_check": "2026-12-22T01:10:03.867512",
   "updates": [
+    {
+      "source": "Claude Code",
+      "title": "v2.1.354",
+      "title_en": "v2.1.354",
+      "summary": "Ce qui a change Ajout de Claude Opus 5.6 (claude-opus-5-6), now the par defaut Opus model on most plans and providers — 1M context, $4/$20 per Mtok Ajout de Claude Sonnet 5.6 (claude-sonnet-5-6), now the par defaut Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Modification de Opus 5.5 and Sonnet 5.5 picks saved to your account to mo",
+      "summary_en": "What's changed\n\nAdded Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok\nAdded Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok\nChanged Opus 5.5 and Sonnet 5.5 picks saved to your account to mo",
+      "changelog_items": [
+        {
+          "type": "added",
+          "text": "Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok"
+        },
+        {
+          "type": "added",
+          "text": "Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok"
+        },
+        {
+          "type": "changed",
+          "text": "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok"
+        },
+        {
+          "type": "changed",
+          "text": "Opus 5.5 and Sonnet 5.5 picks saved to your account to mo"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "is_new": true
+    },
     {
       "source": "Claude Code",
       "title": "v2.1.353",
@@ -82,27 +109,14 @@
       "is_new": false
     },
     {
-      "source": "Claude Code",
-      "title": "v2.1.349",
-      "title_en": "v2.1.349",
-      "summary": "Ce qui a change Ajout de subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues Ajout de Claude Platform, a built-in pl",
-      "summary_en": "What's changed\n\nAdded subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues\nAdded Claude Platform, a built-in pl",
-      "changelog_items": [
-        {
-          "type": "added",
-          "text": "subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues"
-        },
-        {
-          "type": "added",
-          "text": "Claude Platform, a built-in pl"
-        },
-        {
-          "type": "changed",
-          "text": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-      "is_new": false
+      "source": "SDK Python",
+      "title": "v2.24.0",
+      "title_en": "v2.24.0",
+      "summary": "Fonctionnalites api: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) api: add resource-nomd ID fields to more delete responses and deprecate id api: add prise en charge de Academy enrollments api: add the cmek_not_approved er",
+      "summary_en": "Features\n\napi: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta)\napi: add resource-named ID fields to more delete responses and deprecate id\napi: add support for Academy enrollments\napi: add the cmek_not_approved er",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+      "is_new": true
     },
     {
       "source": "SDK Python",
@@ -145,14 +159,34 @@
       "is_new": false
     },
     {
-      "source": "SDK Python",
-      "title": "v2.19.0",
-      "title_en": "v2.19.0",
-      "summary": "Fonctionnalites api: add async tools and Managed Agents personnalise tool policies Adds status on tool results, the wait_20261101 tool and capabilities.async_tools. Managed Agents gains async_tools on sessions and deployments, and permission_policy on personnalise tools. api:</stro",
-      "summary_en": "Features\n\n\napi: add async tools and Managed Agents custom tool policies\nAdds status on tool results, the wait_20261101 tool and capabilities.async_tools. Managed Agents gains async_tools on sessions and deployments, and permission_policy on custom tools.\n\n\napi:</stro",
+      "source": "SDK TypeScript",
+      "title": "sdk-v1.24.0",
+      "title_en": "sdk-v1.24.0",
+      "summary": "Fonctionnalites api: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) api: add resource-nomd ID fields to more delete responses and deprecate id api: add prise en charge de Academy enrollments api: add the cmek_not_approved er",
+      "summary_en": "Features\n\napi: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta)\napi: add resource-named ID fields to more delete responses and deprecate id\napi: add support for Academy enrollments\napi: add the cmek_not_approved er",
       "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
-      "is_new": false
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0",
+      "is_new": true
+    },
+    {
+      "source": "SDK TypeScript",
+      "title": "bedrock-sdk-v1.4.1",
+      "title_en": "bedrock-sdk-v1.4.1",
+      "summary": "Maintenance internal: share the AWS sign-in code between the AWS and Bedrock clients",
+      "summary_en": "Chores\n\ninternal: share the AWS sign-in code between the AWS and Bedrock clients\n",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1",
+      "is_new": true
+    },
+    {
+      "source": "SDK TypeScript",
+      "title": "aws-sdk-v1.2.3",
+      "title_en": "aws-sdk-v1.2.3",
+      "summary": "Maintenance internal: share the AWS sign-in code between the AWS and Bedrock clients",
+      "summary_en": "Chores\n\ninternal: share the AWS sign-in code between the AWS and Bedrock clients\n",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3",
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
@@ -175,74 +209,34 @@
       "is_new": false
     },
     {
-      "source": "SDK TypeScript",
-      "title": "sdk-v1.22.0",
-      "title_en": "sdk-v1.22.0",
-      "summary": "Fonctionnalites api: add IAM utilisateur and root utilisateur caller tapers for Amazon Bedrock api: add plugin IDs to organization plugin analytics api: add prise en charge de telemetry destinations outside beta api: remove obsolete fields from beta telemetry destinations The",
-      "summary_en": "Features\n\n\napi: add IAM user and root user caller types for Amazon Bedrock\n\n\napi: add plugin IDs to organization plugin analytics\n\n\napi: add support for telemetry destinations outside beta\n\n\napi: remove deprecated fields from beta telemetry destinations\nThe",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0",
-      "is_new": false
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "google-cloud-sdk-v1.2.2",
-      "title_en": "google-cloud-sdk-v1.2.2",
-      "summary": "Maintenance internal: generate the clients for other platforms internal: remove unused dev dependencies",
-      "summary_en": "Chores\n\ninternal: generate the clients for other platforms\ninternal: remove unused dev dependencies\n",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2",
-      "is_new": false
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "foundry-sdk-v1.2.2",
-      "title_en": "foundry-sdk-v1.2.2",
-      "summary": "Maintenance internal: generate the clients for other platforms internal: remove unused dev dependencies",
-      "summary_en": "Chores\n\ninternal: generate the clients for other platforms\ninternal: remove unused dev dependencies\n",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.2",
-      "is_new": false
-    },
-    {
       "source": "npm @anthropic-ai/sdk",
-      "title": "v1.23.0",
-      "title_en": "v1.23.0",
-      "summary": "Publie le 2026-12-18",
-      "summary_en": "Publie le 2026-12-18",
+      "title": "v1.24.0",
+      "title_en": "v1.24.0",
+      "summary": "Publie le 2026-12-21",
+      "summary_en": "Publie le 2026-12-21",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "npm @anthropic-ai/claude-code",
-      "title": "v2.1.353",
-      "title_en": "v2.1.353",
-      "summary": "Publie le 2026-12-18",
-      "summary_en": "Publie le 2026-12-18",
+      "title": "v2.1.354",
+      "title_en": "v2.1.354",
+      "summary": "Publie le 2026-12-21",
+      "summary_en": "Publie le 2026-12-21",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "PyPI anthropic",
-      "title": "v2.23.0",
-      "title_en": "v2.23.0",
+      "title": "v2.24.0",
+      "title_en": "v2.24.0",
       "summary": "The official Python library for the anthropic API",
       "summary_en": "The official Python library for the anthropic API",
       "changelog_items": [],
       "url": "https://pypi.org/project/anthropic/",
-      "is_new": false
-    },
-    {
-      "source": "Blog",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk ReportWe’re publishing two u",
-      "title_en": "Updating the alignment and AI R&D risk assessments from our August Risk ReportWe’re publishing two u",
-      "summary": "",
-      "summary_en": "",
-      "changelog_items": [],
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "Blog",
@@ -253,6 +247,26 @@
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "is_new": false
+    },
+    {
+      "source": "Blog",
+      "title": "Updating Claude’s constitutionWe’ve mise a jour de Claude’s constitution, which describes the character and",
+      "title_en": "Updating Claude’s constitutionWe’ve updated Claude’s constitution, which describes the character and",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "is_new": true
+    },
+    {
+      "source": "Blog",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "title_en": "Piloting a speed limit on AI self-improvement",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "is_new": true
     },
     {
       "source": "Blog",
@@ -282,7 +296,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "Blog",
@@ -292,6 +306,16 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "is_new": false
+    },
+    {
+      "source": "Blog",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "title_en": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://www.anthropic.com/news/risk-report-updates",
       "is_new": false
     },
     {
@@ -312,26 +336,6 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/ipo-close",
-      "is_new": false
-    },
-    {
-      "source": "Blog",
-      "title": "Anthropic prices initial public offering",
-      "title_en": "Anthropic prices initial public offering",
-      "summary": "",
-      "summary_en": "",
-      "changelog_items": [],
-      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "is_new": false
-    },
-    {
-      "source": "Blog",
-      "title": "Anthropic launches roadafficher for proposed initial public offering",
-      "title_en": "Anthropic launches roadshow for proposed initial public offering",
-      "summary": "",
-      "summary_en": "",
-      "changelog_items": [],
-      "url": "https://www.anthropic.com/news/roadshow-launch",
       "is_new": false
     },
     {
@@ -366,22 +370,22 @@
     },
     {
       "source": "Recherche",
-      "title": "A new dwarf planet, hidden in public data",
-      "title_en": "A new dwarf planet, hidden in public data",
-      "summary": "",
-      "summary_en": "",
-      "changelog_items": [],
-      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "is_new": false
-    },
-    {
-      "source": "Recherche",
       "title": "Anthropic Economic Index report: Undercurrents",
       "title_en": "Anthropic Economic Index report: Undercurrents",
       "summary": "",
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "is_new": false
+    },
+    {
+      "source": "Recherche",
+      "title": "A new dwarf planet, hidden in public data",
+      "title_en": "A new dwarf planet, hidden in public data",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
       "is_new": false
     },
     {
@@ -447,16 +451,16 @@
   ],
   "versions": {
     "Journal API": "N/A",
-    "Claude Code": "v2.1.353",
-    "Claude Code npm": "v2.1.353",
-    "SDK Python": "v2.23.0",
-    "SDK Python PyPI": "v2.23.0",
-    "SDK TypeScript": "foundry-sdk-v1.2.2",
+    "Claude Code": "v2.1.354",
+    "Claude Code npm": "v2.1.354",
+    "SDK Python": "v2.24.0",
+    "SDK Python PyPI": "v2.24.0",
+    "SDK TypeScript": "vertex-sdk-v1.2.2",
     "Blog Anthropic": "Articles",
     "Recherche": "Publications",
     "Status API": "Incident",
     "GitHub Anthropic": "Repos",
-    "GitHub Claude Code": "v2.1.349",
-    "GitHub SDK Python": "v2.19.0"
+    "GitHub Claude Code": "v2.1.350",
+    "GitHub SDK Python": "v2.20.0"
   }
 }
