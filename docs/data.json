@@ -1,6 +1,36 @@
 {
-  "last_check": "2026-12-22T01:10:03.867512",
+  "last_check": "2026-12-22T23:38:50.661850",
   "updates": [
+    {
+      "source": "Claude Code",
+      "title": "v2.1.356",
+      "title_en": "v2.1.356",
+      "summary": "Ce qui a change Bug fixes and reliability improvements",
+      "summary_en": "What's changed\n\nBug fixes and reliability improvements\n",
+      "changelog_items": [
+        {
+          "type": "changed",
+          "text": "Bug fixes and reliability improvements"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "is_new": true
+    },
+    {
+      "source": "Claude Code",
+      "title": "v2.1.355",
+      "title_en": "v2.1.355",
+      "summary": "Ce qui a change Bug fixes and reliability improvements",
+      "summary_en": "What's changed\n\nBug fixes and reliability improvements\n",
+      "changelog_items": [
+        {
+          "type": "changed",
+          "text": "Bug fixes and reliability improvements"
+        }
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "is_new": true
+    },
     {
       "source": "Claude Code",
       "title": "v2.1.354",
@@ -26,7 +56,7 @@
         }
       ],
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Claude Code",
@@ -79,34 +109,14 @@
       "is_new": false
     },
     {
-      "source": "Claude Code",
-      "title": "v2.1.351",
-      "title_en": "v2.1.351",
-      "summary": "Ce qui a change Bug fixes and reliability improvements",
-      "summary_en": "What's changed\n\nBug fixes and reliability improvements\n",
-      "changelog_items": [
-        {
-          "type": "changed",
-          "text": "Bug fixes and reliability improvements"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
-      "is_new": false
-    },
-    {
-      "source": "Claude Code",
-      "title": "v2.1.350",
-      "title_en": "v2.1.350",
-      "summary": "Ce qui a change Bug fixes and reliability improvements",
-      "summary_en": "What's changed\n\nBug fixes and reliability improvements\n",
-      "changelog_items": [
-        {
-          "type": "changed",
-          "text": "Bug fixes and reliability improvements"
-        }
-      ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
-      "is_new": false
+      "source": "SDK Python",
+      "title": "v2.25.0",
+      "title_en": "v2.25.0",
+      "summary": "Fonctionnalites api: add schema_enforcement_failed to the beta stop_details tapers api: add prise en charge de Claude Tag Bundle credentials and domains api: add prise en charge de creating and renaming Claude Tag Bundles api: add prise en charge de resumption and server timeouts",
+      "summary_en": "Features\n\n\napi: add schema_enforcement_failed to the beta stop_details types\n\n\napi: add support for Claude Tag Bundle credentials and domains\n\n\napi: add support for creating and renaming Claude Tag Bundles\n\n\napi: add support for resumption and server timeouts\n",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "is_new": true
     },
     {
       "source": "SDK Python",
@@ -116,7 +126,7 @@
       "summary_en": "Features\n\napi: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta)\napi: add resource-named ID fields to more delete responses and deprecate id\napi: add support for Academy enrollments\napi: add the cmek_not_approved er",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK Python",
@@ -149,14 +159,44 @@
       "is_new": false
     },
     {
-      "source": "SDK Python",
-      "title": "v2.20.0",
-      "title_en": "v2.20.0",
-      "summary": "Fonctionnalites api: add claude.ai Project filtrage and grouping to the usage and cost reports api: add delivery_health.traces to beta telemetry destinations api: add Project tag filtrage and grouping to the usage and cost reports api: add prise en charge de Project tags in the Admin API",
-      "summary_en": "Features\n\napi: add claude.ai Project filtering and grouping to the usage and cost reports\napi: add delivery_health.traces to beta telemetry destinations\napi: add Project tag filtering and grouping to the usage and cost reports\napi: add support for Project tags in the Admin API\n",
+      "source": "SDK TypeScript",
+      "title": "vertex-sdk-v1.2.3",
+      "title_en": "vertex-sdk-v1.2.3",
+      "summary": "Corrections de bugs vertex: don't repeat the version in the URL of a raw request Maintenance internal: only remove a repeated version from the URL of raw requests on Vertex Documentation use Claude Sonnet 5.6 in examples",
+      "summary_en": "Bug Fixes\n\nvertex: don't repeat the version in the URL of a raw request\n\nChores\n\ninternal: only remove a repeated version from the URL of raw requests on Vertex\n\nDocumentation\n\nuse Claude Sonnet 5.6 in examples\n",
       "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
-      "is_new": false
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3",
+      "is_new": true
+    },
+    {
+      "source": "SDK TypeScript",
+      "title": "sdk-v1.25.0",
+      "title_en": "sdk-v1.25.0",
+      "summary": "Fonctionnalites api: add schema_enforcement_failed to the beta stop_details tapers api: add prise en charge de Claude Tag Bundle credentials and domains api: add prise en charge de creating and renaming Claude Tag Bundles api: add prise en charge de resumption and server timeouts",
+      "summary_en": "Features\n\n\napi: add schema_enforcement_failed to the beta stop_details types\n\n\napi: add support for Claude Tag Bundle credentials and domains\n\n\napi: add support for creating and renaming Claude Tag Bundles\n\n\napi: add support for resumption and server timeouts\n",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+      "is_new": true
+    },
+    {
+      "source": "SDK TypeScript",
+      "title": "foundry-sdk-v1.2.3",
+      "title_en": "foundry-sdk-v1.2.3",
+      "summary": "Corrections de bugs client: masquer the methods that a cloud platform lacks from its client Documentation use Claude Sonnet 5.6 in examples",
+      "summary_en": "Bug Fixes\n\nclient: hide the methods that a cloud platform lacks from its client\n\nDocumentation\n\nuse Claude Sonnet 5.6 in examples\n",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3",
+      "is_new": true
+    },
+    {
+      "source": "SDK TypeScript",
+      "title": "bedrock-sdk-v1.4.2",
+      "title_en": "bedrock-sdk-v1.4.2",
+      "summary": "Documentation use Claude Sonnet 5.6 in examples",
+      "summary_en": "Documentation\n\nuse Claude Sonnet 5.6 in examples\n",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.2",
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
@@ -166,72 +206,32 @@
       "summary_en": "Features\n\napi: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta)\napi: add resource-named ID fields to more delete responses and deprecate id\napi: add support for Academy enrollments\napi: add the cmek_not_approved er",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0",
-      "is_new": true
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "bedrock-sdk-v1.4.1",
-      "title_en": "bedrock-sdk-v1.4.1",
-      "summary": "Maintenance internal: share the AWS sign-in code between the AWS and Bedrock clients",
-      "summary_en": "Chores\n\ninternal: share the AWS sign-in code between the AWS and Bedrock clients\n",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1",
-      "is_new": true
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "aws-sdk-v1.2.3",
-      "title_en": "aws-sdk-v1.2.3",
-      "summary": "Maintenance internal: share the AWS sign-in code between the AWS and Bedrock clients",
-      "summary_en": "Chores\n\ninternal: share the AWS sign-in code between the AWS and Bedrock clients\n",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3",
-      "is_new": true
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "sdk-v1.23.0",
-      "title_en": "sdk-v1.23.0",
-      "summary": "Fonctionnalites api: add Claude Science to the product filtre of the usage and cost reports api: add connector fichier upload and download counts to utilisateur analytics api: add each utilisateur's tagged request count to the analytics utilisateurs report api: add images in MCP tool re",
-      "summary_en": "Features\n\n\napi: add Claude Science to the product filter of the usage and cost reports\n\n\napi: add connector file upload and download counts to user analytics\n\n\napi: add each user's tagged request count to the analytics users report\n\n\napi: add images in MCP tool re",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
-      "is_new": false
-    },
-    {
-      "source": "SDK TypeScript",
-      "title": "vertex-sdk-v1.2.2",
-      "title_en": "vertex-sdk-v1.2.2",
-      "summary": "Maintenance internal: remove unused dev dependencies",
-      "summary_en": "Chores\n\ninternal: remove unused dev dependencies\n",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2",
       "is_new": false
     },
     {
       "source": "npm @anthropic-ai/sdk",
-      "title": "v1.24.0",
-      "title_en": "v1.24.0",
-      "summary": "Publie le 2026-12-21",
-      "summary_en": "Publie le 2026-12-21",
+      "title": "v1.25.0",
+      "title_en": "v1.25.0",
+      "summary": "Publie le 2026-12-22",
+      "summary_en": "Publie le 2026-12-22",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
       "is_new": true
     },
     {
       "source": "npm @anthropic-ai/claude-code",
-      "title": "v2.1.354",
-      "title_en": "v2.1.354",
-      "summary": "Publie le 2026-12-21",
-      "summary_en": "Publie le 2026-12-21",
+      "title": "v2.1.356",
+      "title_en": "v2.1.356",
+      "summary": "Publie le 2026-12-22",
+      "summary_en": "Publie le 2026-12-22",
       "changelog_items": [],
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
       "is_new": true
     },
     {
       "source": "PyPI anthropic",
-      "title": "v2.24.0",
-      "title_en": "v2.24.0",
+      "title": "v2.25.0",
+      "title_en": "v2.25.0",
       "summary": "The official Python library for the anthropic API",
       "summary_en": "The official Python library for the anthropic API",
       "changelog_items": [],
@@ -256,7 +256,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -266,7 +266,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -296,7 +296,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Blog",
@@ -336,7 +336,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://www.anthropic.com/news/ipo-close",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "Recherche",
@@ -430,6 +430,16 @@
     },
     {
       "source": "Nouveau Depot",
+      "title": "crypto-notes",
+      "title_en": "crypto-notes",
+      "summary": "",
+      "summary_en": "",
+      "changelog_items": [],
+      "url": "https://github.com/anthropics/crypto-notes",
+      "is_new": true
+    },
+    {
+      "source": "Nouveau Depot",
       "title": "anthropic-sdk-rust",
       "title_en": "anthropic-sdk-rust",
       "summary": "Anthropic's client library for the Claude API (public beta)",
@@ -437,30 +447,20 @@
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-rust",
       "is_new": false
-    },
-    {
-      "source": "Nouveau Depot",
-      "title": "art-paper-data",
-      "title_en": "art-paper-data",
-      "summary": "Data package for the ART manuscript.",
-      "summary_en": "Data package for the ART manuscript.",
-      "changelog_items": [],
-      "url": "https://github.com/anthropics/art-paper-data",
-      "is_new": false
     }
   ],
   "versions": {
     "Journal API": "N/A",
-    "Claude Code": "v2.1.354",
-    "Claude Code npm": "v2.1.354",
-    "SDK Python": "v2.24.0",
-    "SDK Python PyPI": "v2.24.0",
-    "SDK TypeScript": "vertex-sdk-v1.2.2",
+    "Claude Code": "v2.1.356",
+    "Claude Code npm": "v2.1.356",
+    "SDK Python": "v2.25.0",
+    "SDK Python PyPI": "v2.25.0",
+    "SDK TypeScript": "sdk-v1.24.0",
     "Blog Anthropic": "Articles",
     "Recherche": "Publications",
     "Status API": "Incident",
     "GitHub Anthropic": "Repos",
-    "GitHub Claude Code": "v2.1.350",
-    "GitHub SDK Python": "v2.20.0"
+    "GitHub Claude Code": "v2.1.352",
+    "GitHub SDK Python": "v2.21.0"
   }
 }
