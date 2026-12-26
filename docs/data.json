@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-25T23:15:55.343393",
+  "last_check": "2026-12-26T22:36:19.392696",
   "updates": [
     {
       "source": "Claude Code",
@@ -106,7 +106,7 @@
       "summary_en": "Features\n\napi: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta)\napi: add resource-named ID fields to more delete responses and deprecate id\napi: add support for Academy enrollments\napi: add the cmek_not_approved er",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "SDK Python",
@@ -416,7 +416,7 @@
       "summary_en": "",
       "changelog_items": [],
       "url": "https://github.com/anthropics/crypto-notes",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "Nouveau Depot",
