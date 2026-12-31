@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-31T00:16:35.736341",
+  "last_check": "2026-12-31T23:57:57.138160",
   "updates": [
     {
       "source": "Claude Code",
@@ -136,7 +136,7 @@
       "summary_en": "Features\n\n\napi: add skill_id, message_batch_id and similar fields to delete responses and deprecate their id\n\n\napi: add allow_on_chats_and_sessions to Project tag keys\n\n\napi: add chat and session tags to the usage and cost reports\n\n\na",
       "changelog_items": [],
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
-      "is_new": false
+      "is_new": true
     },
     {
       "source": "SDK TypeScript",
